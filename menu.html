@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu del Ristorante</title>
+    <style>
+        body {
+            font-family: 'Helvetica', Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            margin: 0;
+            color: #333;
+        }
+
+        .header p {
+            font-size: 18px;
+            color: #777;
+        }
+
+        .menu-category {
+            margin-bottom: 40px;
+        }
+
+        .menu-category h2 {
+            font-size: 28px;
+            color: #333;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 18px;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .price {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+            margin-top: 40px;
+        }
+
+        .footer a {
+            color: #e74c3c;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header del menu -->
+        <div class="header">
+            <h1>Menu del Ristorante</h1>
+            <p>Scansiona il QR code per visualizzare il nostro menu completo.</p>
+        </div>
+
+        <!-- Categoria Antipasti -->
+        <div class="menu-category">
+            <h2>Antipasti</h2>
+            <div class="menu-item">
+                <span>Bruschetta al Pomodoro</span>
+                <span class="price">€5,00</span>
+            </div>
+            <div class="menu-item">
+                <span>Caponata Siciliana</span>
+                <span class="price">€6,50</span>
+            </div>
+        </div>
+
+        <!-- Categoria Primi Piatti -->
+        <div class="menu-category">
+            <h2>Primi Piatti</h2>
+            <div class="menu-item">
+                <span>Spaghetti alla Carbonara</span>
+                <span class="price">€12,00</span>
+            </div>
+            <div class="menu-item">
+                <span>Lasagna alla Bolognese</span>
+                <span class="price">€13,50</span>
+            </div>
+        </div>
+
+        <!-- Categoria Secondi Piatti -->
+        <div class="menu-category">
+            <h2>Secondi Piatti</h2>
+            <div class="menu-item">
+                <span>Tagliata di Manzo</span>
+                <span class="price">€18,00</span>
+            </div>
+            <div class="menu-item">
+                <span>Filetto di Branzino</span>
+                <span class="price">€20,00</span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2025 Ristorante La Dolce Vita | <a href="https://www.mysite.com">Visita il nostro sito</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
